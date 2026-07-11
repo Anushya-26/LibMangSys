@@ -1,4 +1,4 @@
-Library Management System using Spring core 
+Library Management System using Hibernate 
 ==> Includes 
   > CRUD operation
   > Find by relation
